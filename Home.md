@@ -1,0 +1,1 @@
+Documentation/Information see Contao-Wiki: http://de.contaowiki.org/PiwikCharts_im_Backend (German)
