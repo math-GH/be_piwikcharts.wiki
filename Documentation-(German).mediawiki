@@ -1,3 +1,9 @@
+Version der Erweiterung: 	1.4.X
+Kompatibilität mit Contao Version: 	2.9.0 - 3.3.4
+Link zum Extension Repository: 	http://contao.org/de/extension-list/view/be_piwikcharts.html
+Link zum Tracker: 	https://community.contao.org/de/showthread.php?34266-be_piwikcharts-Besucherstatistiken-aus-Piwik-im-Backend-anzeigen
+Anmerkung: 	English translation also available. See International Contao Forum: https://community.contao.org/en/showthread.php?22615-be_piwikcharts-Stats-visitors-from-Piwik-shown-in-Contao-Backend
+
 =Vorausssetzungen=
 *Eine Piwikinstalliation (Die Installation und Verwendung von Piwik kann [[Piwik|hier]] nachgelesen werden)
 *Installation der Erweiterung be_piwikcharts
