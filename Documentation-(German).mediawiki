@@ -10,7 +10,8 @@
 * [https://contao.org/en/extension-list/view/be_piwikcharts.html Englisch - English]
 
 =Funktionen=
-Abbildung: https://de.contaowiki.org/images/de/thumb/5/57/Bepiwikcharts_overview.jpg/750px-Bepiwikcharts_overview.jpg.png
+![Bepiwikcharts_overview jpg](https://user-images.githubusercontent.com/1645099/89329282-e42bd780-d68e-11ea-969f-2860242b8a45.png)
+
 ==Statistiken==
 Folgende Statistiken werden im Standard-Template angezeigt:
 * Anzahl Besucher in den letzten 30 Minuten
