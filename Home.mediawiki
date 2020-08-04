@@ -6,7 +6,7 @@
 * im Backend eine Auswahl an Besucher-Statistiken bereit stellen
 
 =Sprachen/Translations=
-* [https://contao.org/de/extension-list/view/be_piwikcharts.html Deutsch - German]
+* [https://contao.org/de/erweiterungsliste/view/be_piwikcharts.html Deutsch - German]
 * [https://contao.org/en/extension-list/view/be_piwikcharts.html Englisch - English]
 
 =Funktionen=
