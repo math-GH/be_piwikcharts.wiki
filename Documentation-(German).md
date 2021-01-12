@@ -10,7 +10,7 @@ Anmerkung: 	English translation also available. See International Contao Forum: 
 * im Backend eine Auswahl an Besucher-Statistiken bereit stellen
 
 # Funktionen
-Abbildung: https://user-images.githubusercontent.com/1645099/89329282-e42bd780-d68e-11ea-969f-2860242b8a45.png
+Abbildung: ![](https://user-images.githubusercontent.com/1645099/89329282-e42bd780-d68e-11ea-969f-2860242b8a45.png)
 
 
 ## Statistiken
@@ -38,7 +38,7 @@ Folgende Statistiken werden im Standard-Template angezeigt:
 ## Matomo-Installation
 Um die Statistiken von außerhalb aufrufen zu können wird eine Zugriffsberechtigung auf die API von Matomo benötigt. Der Zugriff ist mit dem anonymous-User möglich als auch mit einem extra angelegten User. Die Benutzer werden in Matomo unter "Einstellungen" (rechts oben), Reiterseite "Benutzer" verwaltet:
 
-Abbildung: https://user-images.githubusercontent.com/1645099/89329849-b09d7d00-d68f-11ea-955b-4cb33e95b74c.png
+Abbildung: ![](https://user-images.githubusercontent.com/1645099/89329849-b09d7d00-d68f-11ea-955b-4cb33e95b74c.png)
 
 Der anonymous-User hat in der Standardeinstellung keine Zugriffsrechte (erkennbar an dem grünen Punkt unter "Kein Zugriff" und dem roten Punkt unter "Ansicht") und müsste aktiviert werden (auf den roten Punkte unter "Ansicht" klicken, so dass es ein grüner Punkt wird). Vorteil des anonymous-User: es wird kein vertraulicher Auth-Token benötigt. Nachteil: Der anoynomous-User ist allgemein bekannt. Nach der Aktivierung kann jeder (auch Unberechtigte) auf die Statistiken zugreifen.
 
