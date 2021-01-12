@@ -2,18 +2,18 @@ Hilfe/Forum: 	https://community.contao.org/de/showthread.php?34266-be_piwikchart
 
 Anmerkung: 	English translation also available. See International Contao Forum: https://community.contao.org/en/showthread.php?22615-be_piwikcharts-Stats-visitors-from-Matomo-shown-in-Contao-Backend
 
-=Vorausssetzungen=
-*Eine Matomoinstalliation (Download von https://matomo.org)
-*Installation der Erweiterung be_piwikcharts
+# Vorausssetzungen
+* Eine Matomoinstalliation (Download von https://matomo.org)
+* Installation der Erweiterung be_piwikcharts
 
-=Ziele der Erweiterung=
+# Ziele der Erweiterung
 * im Backend eine Auswahl an Besucher-Statistiken bereit stellen
 
-=Funktionen=
+# Funktionen
 Abbildung: https://user-images.githubusercontent.com/1645099/89329282-e42bd780-d68e-11ea-969f-2860242b8a45.png
 
 
-==Statistiken==
+## Statistiken
 Folgende Statistiken werden im Standard-Template angezeigt:
 * Anzahl Besucher in den letzten 30 Minuten
 * Anzahl Besucher in den letzten 24 Stunden
@@ -28,14 +28,14 @@ Folgende Statistiken werden im Standard-Template angezeigt:
 * Häufigsten Seiten (Daten der letzten 30 Tage) [Tabelle]
 * Downloads (Daten der letzten 30 Tage) [Tabelle]
 
-==weitere Funktionen==
+## weitere Funktionen
 * Auf der Startseite des Backends können eine kleine Auswahl an Statistiken optional angezeigt werden. (in Contao 4 aktuell nicht möglich)
 * Link "OptOut": setzt einen Cookie um eigene Besuche nicht in der Statistik zu erfassen.
 * Link "drucken": Die angezeigten Statistiken können ausgedruckt werden.
 * Auto-Login: Auto-Login-Daten (Username + Passwort) für den Login in den Matomo-Server können (optional) hinterlegt werden
 
-=Einstellungen=
-==Matomo-Installation==
+# Einstellungen
+## Matomo-Installation
 Um die Statistiken von außerhalb aufrufen zu können wird eine Zugriffsberechtigung auf die API von Matomo benötigt. Der Zugriff ist mit dem anonymous-User möglich als auch mit einem extra angelegten User. Die Benutzer werden in Matomo unter "Einstellungen" (rechts oben), Reiterseite "Benutzer" verwaltet:
 
 Abbildung: https://user-images.githubusercontent.com/1645099/89329849-b09d7d00-d68f-11ea-955b-4cb33e95b74c.png
@@ -44,7 +44,7 @@ Der anonymous-User hat in der Standardeinstellung keine Zugriffsrechte (erkennba
 
 Empfohlener Weg: Neuen Matomo-User anlegen. Der User-Name und das dazugehörige Passwort können beliebig komplex sein. User-Name und Passwort werden nicht weiter benötigt. Der Auth-Token wird automatisch generiert und sollte nicht öffentlich verwendet werden.
 
-==Backend Contao==
+## Backend Contao
 * Die Einstellungen für die Erweiterung findet man unter "System"->"Einstellungen" im Abschnitt "Matomo-Statistiken"
 
 Abbildung: https://user-images.githubusercontent.com/1645099/89329769-8c41a080-d68f-11ea-9b42-920be616a44d.jpg
@@ -57,10 +57,10 @@ Abbildung: https://user-images.githubusercontent.com/1645099/89329769-8c41a080-d
 
 Wenn Informationen fehlen, so werden automatisch die Verbindungsdaten zur Demo-Statistik von Matomo (http://demo.piwik.org) verwendet.
 
-=weitere Statistiken anzeigen=
+# weitere Statistiken anzeigen=
 Es ist relativ einfach möglich weitere Statistiken anzeigen zu lassen bzw. Statistiken aus der Übersicht heraus zu nehmen. Dazu muss das Template "be_piwikcharts" bearbeitet werden (Backend: "Layout" -> "Templates").
 
-==neue Grafik==
+## neue Grafik
 Die Methode "printChart()" (Klasse "bepiwikcharts") wird benötigt:
 
 printChart( $graphType, $apiModule, $period, $date, $width, $height, $scale, $apiAction, $additional )
@@ -76,11 +76,10 @@ printChart( $graphType, $apiModule, $period, $date, $width, $height, $scale, $ap
 
 So kann ein Graf erstellt und in das Template eingebaut eingebaut werden, der die Besucheranzahl der letzten 30 Wochen anzeigt. Die Grafik wird breit wie die Seite und die Linie in grün dargestellt:
 
-<source lang="php">
+```<source lang="php">
 <?php
 $bepiwikchart = new bepiwikcharts();
 echo $bepiwikchart->printChart( "evolution", "VisitsSummary", "week", "previous30", 813, 100, 80, "get", "&colors=,,00ff00" );
 ?>
 </source>
-
-(Documentation copied from: Documentation/Information see Contao-Wiki: http://de.contaowiki.org/MatomoCharts_im_Backend (German))
+```
