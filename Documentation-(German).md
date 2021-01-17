@@ -10,7 +10,7 @@ Anmerkung: 	English translation also available. See International Contao Forum: 
 * im Backend eine Auswahl an Besucher-Statistiken bereit stellen
 
 # Funktionen
-![](https://user-images.githubusercontent.com/1645099/89329282-e42bd780-d68e-11ea-969f-2860242b8a45.png)
+![grafik](https://user-images.githubusercontent.com/1645099/104857040-15832180-5916-11eb-8f15-8984678b16dd.png)
 
 
 ## Statistiken
