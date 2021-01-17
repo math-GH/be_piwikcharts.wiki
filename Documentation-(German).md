@@ -35,6 +35,17 @@ Folgende Statistiken werden im Standard-Template angezeigt:
 * Auto-Login: Auto-Login-Daten (Username + Passwort) für den Login in den Matomo-Server können (optional) hinterlegt werden
 
 # Einstellungen
+Einen neuen Nutzer anlegen (Name: z.B. "statistik"). NICHT den bereits vorhandenen User anonymous nutzen.
+![grafik](https://user-images.githubusercontent.com/1645099/104857208-25e7cc00-5917-11eb-97b9-9222d1328e45.png)
+![grafik](https://user-images.githubusercontent.com/1645099/104857190-fcc73b80-5916-11eb-97e7-6c0678b04a90.png)
+
+Dann als dieser neue Nutzer einloggen und das Token generieren:
+Einstellungen -> Persönlich -> Sicherheit
+![grafik](https://user-images.githubusercontent.com/1645099/104857101-8591a780-5916-11eb-834e-c7722b1f9d99.png)
+Token kopieren (er wird danach nie wieder angezeigt)
+![grafik](https://user-images.githubusercontent.com/1645099/104857150-c4276200-5916-11eb-8799-c32fdd3afc98.png)
+
+# Einstellungen alt (Piwik)
 ## Matomo-Installation
 Um die Statistiken von außerhalb aufrufen zu können wird eine Zugriffsberechtigung auf die API von Matomo benötigt. Der Zugriff ist mit dem anonymous-User möglich als auch mit einem extra angelegten User. Die Benutzer werden in Matomo unter "Einstellungen" (rechts oben), Reiterseite "Benutzer" verwaltet:
 
